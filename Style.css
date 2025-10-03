@@ -1,0 +1,16 @@
+.head{
+display: flex; 
+align-items: center; 
+gap: 20px;
+border-radius: 50px;
+}
+
+.foto{
+    border-radius: 50px;
+}
+
+.links{
+margin: 15px;
+}
+
+
